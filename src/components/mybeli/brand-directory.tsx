@@ -34,7 +34,7 @@ export function BrandDirectory({ brands }: BrandDirectoryProps) {
   // Count per category
   const counts = useMemo(() => {
     const all = brands.length;
-    const cats = ["fnb", "coffee", "fashion", "beauty", "chocolate", "lifestyle", "health"] as Category[];
+    const cats = ["fnb", "coffee", "fashion", "beauty", "chocolate", "condiments", "dairy", "biscuits", "haircare", "bags", "perfume", "shoes", "electronics", "lifestyle", "health"] as Category[];
     const record: Record<string, number> = { all };
     for (const cat of cats) {
       record[cat] = brands.filter((b) => b.category === cat).length;

@@ -30,6 +30,121 @@
     "headquartered": "Kuala Lumpur"
   },
   {
+    "slug": "marrybrown",
+    "name": "Marrybrown",
+    "category": "fnb",
+    "description": "Malaysia's largest homegrown fast-food chain and one of the world's few Muslim-owned fast food brands. Marrybrown serves fried chicken, burgers, and local favourites with a distinctly Malaysian touch.",
+    "website": "https://www.marrybrown.com",
+    "tags": ["fast food", "fried chicken", "halal", "burger"],
+    "founded": 1981,
+    "headquartered": "Johor Bahru"
+  },
+  {
+    "slug": "myburgerlab",
+    "name": "myBurgerLab",
+    "category": "fnb",
+    "description": "A cult-favourite Malaysian burger brand known for its science-lab concept, creative burger names, and premium charcoal buns. myBurgerLab has built a loyal following through quality and quirky branding.",
+    "website": "https://www.myburgerlab.com",
+    "tags": ["burger", "gourmet", "casual dining", "charcoal bun"],
+    "founded": 2012,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "tealive",
+    "name": "Tealive",
+    "category": "fnb",
+    "description": "Malaysia's leading bubble tea brand with hundreds of outlets across the country. Tealive offers a wide range of tea-based beverages crafted to suit local palates and lifestyles.",
+    "website": "https://www.tealive.com.my",
+    "tags": ["bubble tea", "beverages", "tea", "milk tea"],
+    "founded": 2017,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "sugarbun",
+    "name": "Sugarbun",
+    "category": "fnb",
+    "description": "A beloved Sarawakian fast-food chain and one of Malaysia's earliest homegrown fast-food brands. Sugarbun is deeply rooted in Borneo culture and continues to serve comfort food to generations of Sarawakians.",
+    "website": "https://www.sugarbun.com",
+    "tags": ["fast food", "Sarawak", "Borneo", "fried chicken"],
+    "founded": 1978,
+    "headquartered": "Kuching, Sarawak"
+  },
+  {
+    "slug": "ramly-burger",
+    "name": "Ramly Burger",
+    "category": "fnb",
+    "description": "An iconic Malaysian street food brand known for its distinctive Ramly beef and chicken patties found at pasar malams and roadside stalls across the country. A true taste of Malaysian street culture.",
+    "website": "https://www.ramly.com.my",
+    "tags": ["street food", "burger", "pasar malam", "halal"],
+    "founded": 1984,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "pezzo",
+    "name": "Pezzo",
+    "category": "fnb",
+    "description": "A popular pizza-by-the-slice concept with strong presence in Malaysian malls. Pezzo offers freshly baked, affordable slices with bold toppings — the go-to quick bite for shoppers.",
+    "website": "https://www.pezzo.com.my",
+    "tags": ["pizza", "fast casual", "mall food", "slices"],
+    "founded": 2013,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "inside-scoop",
+    "name": "Inside Scoop",
+    "category": "fnb",
+    "description": "A premium Malaysian artisan ice cream brand known for its creative, locally-inspired flavours. Inside Scoop has built a cult following for its quality ingredients and unique offerings like pandan, teh tarik, and more.",
+    "website": "https://www.insidescoop.com.my",
+    "tags": ["ice cream", "artisan", "dessert", "local flavours"],
+    "founded": 2013,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "ig-ais-krim",
+    "name": "IG Ais Krim",
+    "category": "fnb",
+    "description": "Sarawak's beloved ice cream brand famous for its gula apong (palm sugar) flavour — a true taste of Borneo. IG Ais Krim has become a must-try for anyone visiting Sarawak.",
+    "website": "https://www.instagram.com/ig.aiskrim",
+    "tags": ["ice cream", "Sarawak", "gula apong", "Borneo dessert"],
+    "headquartered": "Sarawak"
+  },
+  {
+    "slug": "beutea",
+    "name": "Beutea",
+    "category": "fnb",
+    "description": "A Sarawakian bubble tea brand that has won hearts with its refreshing drinks and unique local-inspired flavours. Beutea is a proud Borneo beverage brand with a growing fanbase.",
+    "website": "https://www.instagram.com/beutea.my",
+    "tags": ["bubble tea", "beverages", "Sarawak", "Borneo"],
+    "headquartered": "Sarawak"
+  },
+  {
+    "slug": "lorong-coffee",
+    "name": "Lorong Coffee",
+    "category": "coffee",
+    "description": "A cosy Malaysian specialty coffee brand that brings the charm of back-alley kopitiam culture into a modern café setting. Lorong Coffee celebrates local coffee heritage with contemporary brewing methods.",
+    "website": "https://www.lorongcoffee.com.my",
+    "tags": ["coffee", "specialty", "kopitiam", "local heritage"],
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "leaves",
+    "name": "Leaves",
+    "category": "fnb",
+    "description": "A Malaysian tea and beverage café concept that celebrates the art of tea with premium loose-leaf blends and creative tea-based drinks. Leaves is a serene destination for tea lovers.",
+    "website": "https://www.leavestea.com.my",
+    "tags": ["tea", "beverages", "cafe", "premium"],
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "three-tea",
+    "name": "Three Tea",
+    "category": "fnb",
+    "description": "A Malaysian artisan tea brand offering hand-crafted tea blends inspired by local botanicals and traditional Malaysian herbs. Three Tea bridges traditional tea culture with modern wellness.",
+    "website": "https://www.threetea.com.my",
+    "tags": ["tea", "artisan", "herbal", "beverages"],
+    "headquartered": "Malaysia"
+  },
+  {
     "slug": "san-francisco-coffee",
     "name": "San Francisco Coffee",
     "category": "coffee",
@@ -60,34 +175,127 @@
     "headquartered": "Ipoh, Perak"
   },
   {
-    "slug": "marrybrown",
-    "name": "Marrybrown",
-    "category": "fnb",
-    "description": "Malaysia's largest homegrown fast-food chain and one of the world's few Muslim-owned fast food brands. Marrybrown serves fried chicken, burgers, and local favourites with a distinctly Malaysian touch.",
-    "website": "https://www.marrybrown.com",
-    "tags": ["fast food", "fried chicken", "halal", "burger"],
-    "founded": 1981,
-    "headquartered": "Johor Bahru"
-  },
-  {
-    "slug": "myburgerlab",
-    "name": "myBurgerLab",
-    "category": "fnb",
-    "description": "A cult-favourite Malaysian burger brand known for its science-lab concept, creative burger names, and premium charcoal buns. myBurgerLab has built a loyal following through quality and quirky branding.",
-    "website": "https://www.myburgerlab.com",
-    "tags": ["burger", "gourmet", "casual dining", "charcoal bun"],
-    "founded": 2012,
+    "slug": "gigi-coffee",
+    "name": "Gigi Coffee",
+    "category": "coffee",
+    "description": "A trendy Malaysian coffee brand known for its signature gigi (tooth) branding and youthful, modern café culture. Gigi Coffee serves up quality espresso-based drinks with a quirky, playful identity.",
+    "website": "https://www.gigicoffee.my",
+    "tags": ["coffee", "cafe", "espresso", "modern"],
     "headquartered": "Kuala Lumpur"
   },
   {
-    "slug": "tealive",
-    "name": "Tealive",
-    "category": "fnb",
-    "description": "Malaysia's leading bubble tea brand with hundreds of outlets across the country. Tealive offers a wide range of tea-based beverages crafted to suit local palates and lifestyles.",
-    "website": "https://www.tealive.com.my",
-    "tags": ["bubble tea", "beverages", "tea", "milk tea"],
-    "founded": 2017,
+    "slug": "baskbear-coffee",
+    "name": "Baskbear Coffee",
+    "category": "coffee",
+    "description": "A Malaysian specialty coffee brand with a strong identity built around craft brewing and quality beans. Baskbear Coffee has grown a loyal community of coffee enthusiasts across the country.",
+    "website": "https://www.baskbear.com",
+    "tags": ["coffee", "specialty", "craft", "espresso"],
+    "founded": 2018,
     "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "kopi-hang-tuah",
+    "name": "Kopi Hang Tuah",
+    "category": "coffee",
+    "description": "A traditional Malaysian coffee brand inspired by the legendary warrior Hang Tuah. Kopi Hang Tuah celebrates the rich heritage of Malaysian kopitiam culture with its classic dark roast blends.",
+    "website": "https://www.kopihangtuah.com.my",
+    "tags": ["coffee", "kopitiam", "traditional", "heritage"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "powerroot-alicafe",
+    "name": "Alicafe (PowerRoot)",
+    "category": "coffee",
+    "description": "Malaysia's iconic tongkat ali-infused coffee brand by PowerRoot. Alicafe blends premium coffee with traditional Malaysian herbal roots, creating a uniquely Malaysian health-boosting beverage loved nationwide.",
+    "website": "https://www.powerroot.com.my",
+    "tags": ["coffee", "tongkat ali", "herbal", "health coffee"],
+    "founded": 1999,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "powerroot-alitea",
+    "name": "Alitea (PowerRoot)",
+    "category": "fnb",
+    "description": "A popular Malaysian herbal tea brand by PowerRoot, blending traditional herbs with refreshing tea flavours. Alitea is a trusted wellness beverage for Malaysians seeking a healthier daily drink.",
+    "website": "https://www.powerroot.com.my",
+    "tags": ["tea", "herbal", "wellness", "beverages"],
+    "founded": 1999,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "powerroot-ah-huat",
+    "name": "Ah Huat White Coffee (PowerRoot)",
+    "category": "coffee",
+    "description": "A beloved Malaysian white coffee brand by PowerRoot, inspired by the legendary Ipoh white coffee tradition. Ah Huat White Coffee brings authentic local kopitiam taste to homes across Malaysia.",
+    "website": "https://www.powerroot.com.my",
+    "tags": ["white coffee", "kopitiam", "3-in-1", "Malaysian heritage"],
+    "founded": 1999,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "powerroot-jom-teh",
+    "name": "Jom Teh (PowerRoot)",
+    "category": "fnb",
+    "description": "A classic Malaysian teh tarik-inspired instant tea brand by PowerRoot. Jom Teh captures the authentic taste of the beloved Malaysian tea stall experience in a convenient 3-in-1 format.",
+    "website": "https://www.powerroot.com.my",
+    "tags": ["teh tarik", "tea", "3-in-1", "beverages"],
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "powerroot-oligo",
+    "name": "Oligo (PowerRoot)",
+    "category": "fnb",
+    "description": "A Malaysian chocolate malt drink by PowerRoot enriched with oligosaccharides for digestive health. Oligo Saji is a nutritious and delicious beverage popular with families across Malaysia.",
+    "website": "https://www.powerroot.com.my",
+    "tags": ["chocolate malt", "health drink", "family", "nutrition"],
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "sabah-tea",
+    "name": "Sabah Tea",
+    "category": "fnb",
+    "description": "Malaysia's premium organic tea brand sourced from the highlands of Sabah, Borneo. Sabah Tea offers pure, pesticide-free teas that celebrate the rich biodiversity and natural heritage of Malaysian Borneo.",
+    "website": "https://www.sabahtea.com.my",
+    "tags": ["tea", "organic", "Sabah", "Borneo", "premium"],
+    "headquartered": "Sabah"
+  },
+  {
+    "slug": "yit-foh",
+    "name": "Yit Foh Tea",
+    "category": "fnb",
+    "description": "A renowned Sabahan tea brand from the Tenom highlands, producing quality black tea since the colonial era. Yit Foh Tea is a proud symbol of Sabah's agricultural heritage and one of Borneo's finest teas.",
+    "website": "https://www.yitfohtea.com",
+    "tags": ["tea", "black tea", "Sabah", "Tenom", "heritage"],
+    "headquartered": "Tenom, Sabah"
+  },
+  {
+    "slug": "desa-dairy-farm",
+    "name": "Desa Dairy Farm",
+    "category": "dairy",
+    "description": "A picturesque dairy farm in the highlands of Sabah producing fresh dairy products including milk, yoghurt, and cheese. Desa Dairy Farm is a popular agro-tourism destination and a proud producer of Borneo dairy.",
+    "website": "https://www.desadairyfarm.com.my",
+    "tags": ["dairy", "milk", "yoghurt", "Sabah", "agro-tourism"],
+    "headquartered": "Kundasang, Sabah"
+  },
+  {
+    "slug": "farm-fresh",
+    "name": "Farm Fresh",
+    "category": "dairy",
+    "description": "Malaysia's fastest-growing fresh dairy brand, known for its clean-label, high-quality fresh milk, yoghurt, and dairy beverages. Farm Fresh has revolutionised the Malaysian dairy industry with its farm-to-table approach.",
+    "website": "https://www.farmfresh.com.my",
+    "tags": ["fresh milk", "dairy", "yoghurt", "healthy"],
+    "founded": 2008,
+    "headquartered": "Muar, Johor"
+  },
+  {
+    "slug": "dutch-lady",
+    "name": "Dutch Lady Malaysia",
+    "category": "dairy",
+    "description": "One of Malaysia's most established dairy brands, Dutch Lady Malaysia has been nourishing Malaysians for decades with milk, yoghurt, UHT milk, and growing-up formula. A trusted household name across generations.",
+    "website": "https://www.dutchlady.com.my",
+    "tags": ["milk", "dairy", "UHT", "nutrition"],
+    "founded": 1963,
+    "headquartered": "Petaling Jaya"
   },
   {
     "slug": "bonia",
@@ -130,24 +338,346 @@
     "headquartered": "Petaling Jaya"
   },
   {
-    "slug": "ogawa",
-    "name": "Ogawa",
-    "category": "lifestyle",
-    "description": "A leading Malaysian wellness brand specialising in massage chairs, health equipment, and personal care products. Ogawa has brought premium relaxation technology to homes across Asia.",
-    "website": "https://www.ogawa.com.my",
-    "tags": ["massage chair", "wellness", "health", "lifestyle"],
-    "founded": 1996,
+    "slug": "naelofar",
+    "name": "Naelofar",
+    "category": "fashion",
+    "description": "A Malaysian modest fashion brand founded by celebrity Neelofa. Known for its premium hijabs, modest wear, and accessories, Naelofar has redefined contemporary modest fashion in Malaysia.",
+    "website": "https://www.naelofar.com",
+    "tags": ["modest fashion", "hijab", "accessories", "halal"],
+    "founded": 2014,
     "headquartered": "Kuala Lumpur"
   },
   {
-    "slug": "caring-pharmacy",
-    "name": "Caring Pharmacy",
-    "category": "health",
-    "description": "Malaysia's largest pharmacy retail chain, providing health, beauty, and wellness products under one roof. Caring Pharmacy is trusted by millions of Malaysians for their everyday health needs.",
-    "website": "https://www.caringpharmacy.com",
-    "tags": ["pharmacy", "health", "wellness", "beauty"],
-    "founded": 1994,
+    "slug": "siti-khadijah",
+    "name": "Siti Khadijah",
+    "category": "fashion",
+    "description": "A premium Malaysian telekung and modest wear brand, celebrated for its exquisite craftsmanship and elegant designs. Siti Khadijah has elevated the art of Malaysian modest fashion to a luxury experience.",
+    "website": "https://www.skthelabel.com",
+    "tags": ["telekung", "modest fashion", "premium", "prayer wear"],
+    "founded": 2013,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "christy-ng",
+    "name": "Christy Ng",
+    "category": "fashion",
+    "description": "A Malaysian women's fashion and footwear brand known for its made-to-order shoes, stylish handbags, and contemporary clothing. Christy Ng empowers Malaysian women through fashion-forward, quality designs.",
+    "website": "https://www.christyng.com",
+    "tags": ["shoes", "handbags", "women fashion", "made-to-order"],
+    "founded": 2011,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "noor-arfa",
+    "name": "Noor Arfa",
+    "category": "fashion",
+    "description": "A renowned Malaysian batik and craft brand from Terengganu, preserving the art of traditional batik-making while blending it with contemporary fashion design. A true Malaysian cultural heritage brand.",
+    "website": "https://www.noorarfa.com",
+    "tags": ["batik", "traditional craft", "heritage", "fashion"],
+    "founded": 1986,
+    "headquartered": "Terengganu"
+  },
+  {
+    "slug": "poplook",
+    "name": "Poplook",
+    "category": "fashion",
+    "description": "A Malaysian modest fashion e-commerce brand offering trendy and affordable hijab-friendly clothing. Poplook has become a go-to online destination for modest fashion lovers across Southeast Asia.",
+    "website": "https://www.poplook.com",
+    "tags": ["modest fashion", "online fashion", "hijab-friendly", "women"],
+    "founded": 2009,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "calaqisya",
+    "name": "Calaqisya",
+    "category": "fashion",
+    "description": "A Malaysian modest fashion brand popular for its cosy, wearable everyday clothing. Calaqisya is known for its soft fabrics and relaxed modest styles that resonate with modern Muslim women.",
+    "website": "https://www.calaqisya.com",
+    "tags": ["modest fashion", "hijab", "casual wear", "women"],
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "brand-outlet",
+    "name": "Brand Outlet",
+    "category": "fashion",
+    "description": "Malaysia's popular value fashion retailer offering a wide range of branded clothing, footwear, and accessories at outlet prices. Brand Outlet is a favourite destination for budget-conscious fashion shoppers.",
+    "website": "https://www.brandoutlet.com.my",
+    "tags": ["fashion", "outlet", "affordable", "retail"],
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "bayu-somerset",
+    "name": "Bayu Somerset",
+    "category": "fashion",
+    "description": "A Malaysian fashion brand celebrated for its breathable, elegant modest wear. Bayu Somerset crafts premium everyday clothing with a focus on comfort, quality fabrics, and timeless modest styling.",
+    "website": "https://www.bayusomerset.com",
+    "tags": ["modest fashion", "premium", "women", "elegant"],
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "misclaire",
+    "name": "Misclaire",
+    "category": "fashion",
+    "description": "A Malaysian women's fashion brand offering stylish, affordable modest and casual wear. Misclaire has built a loyal following through its consistent quality and fashion-forward approach to everyday Malaysian style.",
+    "website": "https://www.misclaire.com.my",
+    "tags": ["women fashion", "modest", "casual", "affordable"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "sometime",
+    "name": "Sometime by Asian Designers",
+    "category": "bags",
+    "description": "A Malaysian bag and accessories brand curating unique, thoughtfully designed pieces by local Asian designers. Sometime celebrates artisan craftsmanship and supports the local creative industry.",
+    "website": "https://www.sometime.com.my",
+    "tags": ["bags", "accessories", "local designers", "artisan"],
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "inrea",
+    "name": "Inrea",
+    "category": "bags",
+    "description": "A Malaysian handbag brand offering minimalist, functional designs for the modern woman. Inrea focuses on quality materials and clean aesthetics that fit seamlessly into everyday Malaysian life.",
+    "website": "https://www.inrea.com.my",
+    "tags": ["handbags", "minimalist", "women", "accessories"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "nelissa-hilman",
+    "name": "Nelissa Hilman",
+    "category": "bags",
+    "description": "A premium Malaysian leather goods brand known for its handcrafted shoes and handbags. Nelissa Hilman champions Malaysian craftsmanship with timeless, luxurious designs made for the discerning woman.",
+    "website": "https://www.nelissahilman.com",
+    "tags": ["leather goods", "handbags", "shoes", "premium"],
+    "founded": 2011,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "whimsigirl",
+    "name": "Whimsigirl",
+    "category": "bags",
+    "description": "A Malaysian fashion and bags brand with a playful, whimsical identity. Whimsigirl creates charming bags and accessories that add a touch of fun and personality to everyday Malaysian fashion.",
+    "website": "https://www.whimsigirl.com",
+    "tags": ["bags", "accessories", "playful", "women fashion"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "comme-ca",
+    "name": "Comme Ca",
+    "category": "bags",
+    "description": "A Malaysian lifestyle and bags brand offering effortlessly chic designs. Comme Ca curates stylish, versatile pieces that blend practicality with contemporary Malaysian fashion sensibility.",
+    "website": "https://www.commeca.com.my",
+    "tags": ["bags", "lifestyle", "chic", "accessories"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "hari-bags",
+    "name": "Hari",
+    "category": "bags",
+    "description": "A Malaysian sustainable bag brand committed to ethical production and eco-friendly materials. Hari creates beautiful, functional bags with a conscience — perfect for the environmentally aware Malaysian.",
+    "website": "https://www.haribags.com",
+    "tags": ["bags", "sustainable", "eco-friendly", "ethical"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "maricca",
+    "name": "Maricca",
+    "category": "bags",
+    "description": "A Malaysian luxury handbag brand crafting elegant, statement pieces for sophisticated women. Maricca combines fine materials with bold designs to deliver premium accessories made for the modern Malaysian woman.",
+    "website": "https://www.maricca.com.my",
+    "tags": ["luxury", "handbags", "premium", "women"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "simplysiti",
+    "name": "SimplySiti",
+    "category": "beauty",
+    "description": "A Malaysian beauty brand founded by singing legend Siti Nurhaliza. SimplySiti offers skincare and cosmetics products formulated for Southeast Asian skin, blending natural ingredients with modern science.",
+    "website": "https://www.simplysiti.com",
+    "tags": ["skincare", "cosmetics", "halal beauty", "Malaysian celebrity"],
+    "founded": 2008,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "nurraysa",
+    "name": "Nurraysa",
+    "category": "beauty",
+    "description": "A halal-certified Malaysian beauty brand offering skincare, cosmetics, and personal care products. Nurraysa is committed to clean beauty formulations that cater to modern Muslim women.",
+    "website": "https://www.nurraysa.com",
+    "tags": ["halal", "skincare", "cosmetics", "clean beauty"],
+    "founded": 2013,
+    "headquartered": "Shah Alam"
+  },
+  {
+    "slug": "lumi-beauty",
+    "name": "LUMI Beauty",
+    "category": "beauty",
+    "description": "A Malaysian skincare brand dedicated to brightening and hydrating formulas suited for Southeast Asian skin tones. LUMI Beauty combines science-backed ingredients with accessible pricing for everyday glow.",
+    "website": "https://www.lumibeauty.com.my",
+    "tags": ["skincare", "brightening", "halal", "glow"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "elianto",
+    "name": "Elianto",
+    "category": "beauty",
+    "description": "A Malaysian cosmetics brand offering a wide range of makeup and skincare products at affordable prices. Elianto has been a staple in Malaysian beauty retail for over two decades, known for its bright and trendy offerings.",
+    "website": "https://www.elianto.com.my",
+    "tags": ["cosmetics", "makeup", "affordable", "skincare"],
+    "founded": 1997,
     "headquartered": "Petaling Jaya"
+  },
+  {
+    "slug": "the-raw",
+    "name": "The Raw",
+    "category": "beauty",
+    "description": "A Malaysian natural skincare brand focused on raw, minimally-processed ingredients for clean beauty enthusiasts. The Raw promotes a simple, effective skincare philosophy with transparency in formulation.",
+    "website": "https://www.theraw.com.my",
+    "tags": ["natural skincare", "clean beauty", "minimal", "ingredients"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "cosmoderm",
+    "name": "Cosmoderm",
+    "category": "beauty",
+    "description": "A dermatologist-developed Malaysian skincare brand offering clinical-grade formulations for sensitive and problematic skin. Cosmoderm is trusted by Malaysian dermatologists and consumers for its effective, gentle formulas.",
+    "website": "https://www.cosmoderm.com.my",
+    "tags": ["skincare", "dermatologist", "sensitive skin", "clinical"],
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "good-virtues-co",
+    "name": "Good Virtues Co.",
+    "category": "beauty",
+    "description": "A Malaysian halal personal care brand offering eco-conscious and ethically produced beauty products. Good Virtues Co. combines Islamic values with sustainable beauty practices for the modern Muslim consumer.",
+    "website": "https://www.goodvirtuesco.com",
+    "tags": ["halal", "eco-conscious", "personal care", "sustainable beauty"],
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "zaitun",
+    "name": "Zaitun",
+    "category": "beauty",
+    "description": "A Malaysian halal beauty brand inspired by the richness of olive (zaitun) oil. Zaitun offers skincare and hair care products enriched with natural botanicals, rooted in Islamic beauty traditions.",
+    "website": "https://www.zaitun.com.my",
+    "tags": ["halal", "olive oil", "skincare", "natural beauty"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "pop-fazura",
+    "name": "Pop Fazura",
+    "category": "beauty",
+    "description": "A vibrant Malaysian cosmetics brand by celebrity Fazura, offering bold, colourful makeup collections that celebrate the personality and confidence of Malaysian women. Pop Fazura makes beauty fun and accessible.",
+    "website": "https://www.popfazura.com",
+    "tags": ["cosmetics", "makeup", "celebrity brand", "colourful"],
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "alha-alfa",
+    "name": "Alha Alfa",
+    "category": "beauty",
+    "description": "A Malaysian halal cosmetics brand offering quality makeup and personal care products. Alha Alfa is committed to providing affordable, halal-certified beauty solutions for Malaysian women.",
+    "website": "https://www.alha-alfa.com.my",
+    "tags": ["halal cosmetics", "makeup", "affordable", "women"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "syedewa",
+    "name": "Syedewa",
+    "category": "beauty",
+    "description": "A Malaysian beauty brand specialising in halal skincare and cosmetics with a focus on natural ingredients. Syedewa crafts products that honour traditional Malaysian beauty wisdom with a modern formulation approach.",
+    "website": "https://www.syedewa.com",
+    "tags": ["halal", "natural skincare", "cosmetics", "traditional"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "ramly-skincare",
+    "name": "Ramly Skincare",
+    "category": "beauty",
+    "description": "A Malaysian skincare brand offering targeted solutions for common skin concerns. Ramly Skincare formulates affordable, effective products designed for the Malaysian climate and diverse skin tones.",
+    "website": "https://www.ramlyskincare.com.my",
+    "tags": ["skincare", "affordable", "Malaysian skin", "targeted care"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "the-pastel-shop",
+    "name": "The Pastel Shop",
+    "category": "beauty",
+    "description": "A Malaysian beauty and lifestyle brand with a soft, pastel aesthetic. The Pastel Shop offers skincare, makeup, and accessories with a focus on gentle, skin-loving formulations and charming packaging.",
+    "website": "https://www.thepastelshop.com.my",
+    "tags": ["skincare", "makeup", "pastel", "lifestyle beauty"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "miracle-in-food",
+    "name": "Miracle in Food",
+    "category": "beauty",
+    "description": "A Malaysian beauty brand harnessing the power of food-derived ingredients for skincare. Miracle in Food creates nourishing, edible-grade formulations that are safe, effective, and rooted in natural wellness.",
+    "website": "https://www.miracleinfood.com.my",
+    "tags": ["natural skincare", "food-based", "wellness", "safe beauty"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "sabun-doze",
+    "name": "Sabun Doze",
+    "category": "beauty",
+    "description": "A Malaysian artisan soap brand crafting handmade soaps using natural ingredients. Sabun Doze celebrates traditional Malaysian soap-making with modern, skin-friendly formulations free from harsh chemicals.",
+    "website": "https://www.sabundoze.com",
+    "tags": ["handmade soap", "natural", "artisan", "skincare"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "360-haircare",
+    "name": "360 Haircare",
+    "category": "haircare",
+    "description": "A Malaysian haircare brand offering comprehensive 360-degree hair solutions. From shampoo to treatment, 360 Haircare provides salon-quality products for healthy, beautiful Malaysian hair.",
+    "website": "https://www.360haircare.com.my",
+    "tags": ["haircare", "shampoo", "treatment", "salon quality"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "angry-koala",
+    "name": "Angry Koala",
+    "category": "haircare",
+    "description": "A bold Malaysian haircare brand with a strong personality and effective formulations. Angry Koala offers premium hair products that tackle real hair concerns with attitude and results.",
+    "website": "https://www.angrykoala.com.my",
+    "tags": ["haircare", "premium", "hair treatment", "bold brand"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "high-notes-perfume",
+    "name": "High Notes",
+    "category": "perfume",
+    "description": "A Malaysian niche perfume brand crafting original, locally-inspired fragrances. High Notes composes unique scent stories that capture the essence of Malaysian culture, nature, and heritage.",
+    "website": "https://www.highnotes.com.my",
+    "tags": ["perfume", "fragrance", "niche", "local scents"],
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "ajwa-perfume",
+    "name": "Ajwa",
+    "category": "perfume",
+    "description": "A Malaysian halal perfume brand inspired by the richness of Arabian oud and Islamic fragrance traditions. Ajwa crafts luxurious, long-lasting scents that resonate with the Malaysian Muslim community.",
+    "website": "https://www.ajwaperfume.com.my",
+    "tags": ["halal perfume", "oud", "Arabian fragrance", "luxury"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "marina-rituals",
+    "name": "Marina Rituals",
+    "category": "perfume",
+    "description": "A Malaysian fragrance and personal care brand offering elegant, affordable perfumes and body care products. Marina Rituals celebrates femininity and self-care with beautifully crafted scents.",
+    "website": "https://www.marinarituals.com.my",
+    "tags": ["perfume", "body care", "feminine", "affordable luxury"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "machino",
+    "name": "Machino",
+    "category": "shoes",
+    "description": "A Malaysian footwear brand offering stylish, comfortable shoes for men and women. Machino is known for its quality craftsmanship and wide range of styles that cater to everyday Malaysian fashion needs.",
+    "website": "https://www.machino.com.my",
+    "tags": ["shoes", "footwear", "men", "women"],
+    "headquartered": "Malaysia"
   },
   {
     "slug": "beryls",
@@ -180,73 +710,232 @@
     "headquartered": "Kuala Lumpur"
   },
   {
-    "slug": "simplysiti",
-    "name": "SimplySiti",
-    "category": "beauty",
-    "description": "A Malaysian beauty brand founded by singing legend Siti Nurhaliza. SimplySiti offers skincare and cosmetics products formulated for Southeast Asian skin, blending natural ingredients with modern science.",
-    "website": "https://www.simplysiti.com",
-    "tags": ["skincare", "cosmetics", "halal beauty", "Malaysian celebrity"],
-    "founded": 2008,
+    "slug": "julies-biscuits",
+    "name": "Julie's Biscuits",
+    "category": "biscuits",
+    "description": "A beloved Malaysian biscuit brand famous across Asia for its peanut butter sandwich biscuits and rich tea biscuits. Julie's has been a pantry staple in Malaysian households for decades.",
+    "website": "https://www.julies.com.my",
+    "tags": ["biscuits", "snacks", "peanut butter", "tea biscuits"],
+    "founded": 1981,
     "headquartered": "Kuala Lumpur"
   },
   {
-    "slug": "nurraysa",
-    "name": "Nurraysa",
-    "category": "beauty",
-    "description": "A halal-certified Malaysian beauty brand offering skincare, cosmetics, and personal care products. Nurraysa is committed to clean beauty formulations that cater to modern Muslim women.",
-    "website": "https://www.nurraysa.com",
-    "tags": ["halal", "skincare", "cosmetics", "clean beauty"],
-    "founded": 2013,
+    "slug": "hup-seng",
+    "name": "Hup Seng (Hoko)",
+    "category": "biscuits",
+    "description": "The manufacturer behind the iconic Hoko cream crackers and a wide range of beloved Malaysian biscuits. Hup Seng has been producing quality biscuits since 1958 and remains a household staple across Malaysia.",
+    "website": "https://www.hupseng.com",
+    "tags": ["biscuits", "cream crackers", "snacks", "Hoko"],
+    "founded": 1958,
+    "headquartered": "Batu Pahat, Johor"
+  },
+  {
+    "slug": "mamee",
+    "name": "Mamee",
+    "category": "fnb",
+    "description": "An iconic Malaysian snack and noodle brand, famous for its Mamee Monster snack noodles and a wide range of instant noodles and food products. Mamee has been a beloved part of Malaysian childhood for generations.",
+    "website": "https://www.mamee.com",
+    "tags": ["snacks", "instant noodles", "food", "childhood favourite"],
+    "founded": 1971,
+    "headquartered": "Melaka"
+  },
+  {
+    "slug": "gardenia",
+    "name": "Gardenia",
+    "category": "fnb",
+    "description": "Malaysia's most recognised bread brand, baking fresh, quality bread daily for Malaysian households. Gardenia has been a breakfast table staple for decades, offering an extensive range of breads, buns, and pastries.",
+    "website": "https://www.gardenia.com.my",
+    "tags": ["bread", "bakery", "breakfast", "household"],
+    "founded": 1986,
     "headquartered": "Shah Alam"
   },
   {
-    "slug": "naelofar",
-    "name": "Naelofar",
-    "category": "fashion",
-    "description": "A Malaysian modest fashion brand founded by celebrity Neelofa. Known for its premium hijabs, modest wear, and accessories, Naelofar has redefined contemporary modest fashion in Malaysia.",
-    "website": "https://www.naelofar.com",
-    "tags": ["modest fashion", "hijab", "accessories", "halal"],
-    "founded": 2014,
-    "headquartered": "Kuala Lumpur"
-  },
-  {
-    "slug": "noor-arfa",
-    "name": "Noor Arfa",
-    "category": "fashion",
-    "description": "A renowned Malaysian batik and craft brand from Terengganu, preserving the art of traditional batik-making while blending it with contemporary fashion design. A true Malaysian cultural heritage brand.",
-    "website": "https://www.noorarfa.com",
-    "tags": ["batik", "traditional craft", "heritage", "fashion"],
-    "founded": 1986,
-    "headquartered": "Terengganu"
-  },
-  {
-    "slug": "loob-holding",
-    "name": "Loob Holding (Tealive Parent)",
+    "slug": "yeos",
+    "name": "Yeo's",
     "category": "fnb",
-    "description": "The Malaysian F&B powerhouse behind Tealive and other beverage brands. Loob Holding drives Malaysian F&B innovation and expansion across Southeast Asia.",
-    "website": "https://www.loob.com.my",
-    "tags": ["beverages", "F&B", "bubble tea", "conglomerate"],
-    "founded": 2010,
+    "description": "A heritage Malaysian F&B brand with over 100 years of history, famous for its soy milk, chrysanthemum tea, coconut water, and canned drinks. Yeo's is a cornerstone of Malaysian food culture.",
+    "website": "https://www.yeos.com.my",
+    "tags": ["beverages", "soy milk", "canned drinks", "heritage"],
+    "founded": 1900,
     "headquartered": "Kuala Lumpur"
   },
   {
-    "slug": "familia",
-    "name": "Familia",
+    "slug": "kimball",
+    "name": "Kimball",
+    "category": "condiments",
+    "description": "Malaysia's leading condiment brand, known for its iconic tomato ketchup, chilli sauce, and mayonnaise. Kimball has been a fixture in Malaysian kitchens for generations, enhancing everyday meals with bold flavours.",
+    "website": "https://www.kimball.com.my",
+    "tags": ["ketchup", "chilli sauce", "condiments", "sauces"],
+    "founded": 1919,
+    "headquartered": "Petaling Jaya"
+  },
+  {
+    "slug": "adabi",
+    "name": "Adabi",
+    "category": "condiments",
+    "description": "A trusted Malaysian spice and condiment brand offering a comprehensive range of cooking pastes, curry powders, sauces, and seasonings. Adabi makes authentic Malaysian cooking accessible and flavourful for everyday cooks.",
+    "website": "https://www.adabi.com.my",
+    "tags": ["spices", "curry powder", "cooking paste", "condiments"],
+    "founded": 1973,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "faiza",
+    "name": "Faiza",
+    "category": "condiments",
+    "description": "A popular Malaysian brand specialising in rice and curry powders with authentic Malaysian flavours. Faiza's products are a staple in Malaysian kitchens, trusted for their quality and consistent taste across generations.",
+    "website": "https://www.faiza.com.my",
+    "tags": ["rice", "curry powder", "spices", "condiments"],
+    "founded": 1980,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "peppertory",
+    "name": "Peppertory Food & Beverage",
+    "category": "condiments",
+    "description": "A Malaysian artisan sauce and condiment brand celebrating the unique flavours of Sarawak pepper and local Malaysian spices. Peppertory crafts premium, small-batch sauces that highlight the best of Malaysian culinary heritage.",
+    "website": "https://www.peppertory.com.my",
+    "tags": ["sauces", "Sarawak pepper", "artisan", "condiments"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "agromas",
+    "name": "Agromas",
+    "category": "condiments",
+    "description": "A Malaysian food manufacturer producing quality cooking sauces, pastes, and seasoning products. Agromas is committed to making authentic Malaysian flavours available to every household through its extensive product range.",
+    "website": "https://www.agromas.com.my",
+    "tags": ["sauces", "cooking paste", "seasoning", "Malaysian cuisine"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "lee-fah",
+    "name": "Lee Fah Mee",
     "category": "fnb",
-    "description": "A Malaysian dining brand focused on hearty, comforting meals for the whole family. Familia brings quality home-style cooking into a modern restaurant setting across Malaysia.",
-    "website": "https://www.familia.com.my",
-    "tags": ["restaurant", "family dining", "comfort food"],
-    "founded": 2010,
+    "description": "A heritage Malaysian noodle brand that has been crafting quality handmade noodles since 1943. Lee Fah Mee's authentic noodles are used in famous Malaysian dishes and sold across the country.",
+    "website": "https://www.leefah.com.my",
+    "tags": ["noodles", "handmade", "heritage", "Malaysian cuisine"],
+    "founded": 1943,
     "headquartered": "Kuala Lumpur"
   },
   {
-    "slug": "vim-co",
-    "name": "VIM & Co.",
+    "slug": "jalen",
+    "name": "Jalen",
+    "category": "condiments",
+    "description": "A Malaysian sauce and condiment brand specialising in authentic Malaysian dipping sauces, sambals, and cooking pastes. Jalen brings the bold, layered flavours of Malaysian cuisine into convenient, ready-to-use products.",
+    "website": "https://www.jalen.com.my",
+    "tags": ["sambal", "dipping sauce", "cooking paste", "Malaysian flavours"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "yakin",
+    "name": "Yakin",
+    "category": "condiments",
+    "description": "A Malaysian oyster sauce and seasoning brand trusted by home cooks and professional chefs alike. Yakin delivers consistent, rich flavour that elevates everyday Malaysian and Chinese-inspired cooking.",
+    "website": "https://www.yakin.com.my",
+    "tags": ["oyster sauce", "seasoning", "condiments", "cooking"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "pensonic",
+    "name": "Pensonic",
+    "category": "electronics",
+    "description": "Malaysia's homegrown electronics brand offering affordable home appliances, audio equipment, and consumer electronics. Pensonic has been making quality electronics accessible to Malaysian households for decades.",
+    "website": "https://www.pensonic.com",
+    "tags": ["electronics", "home appliances", "audio", "affordable"],
+    "founded": 1974,
+    "headquartered": "Penang"
+  },
+  {
+    "slug": "cornell",
+    "name": "Cornell",
+    "category": "electronics",
+    "description": "A Malaysian consumer electronics brand offering a wide range of home appliances and personal electronics at value prices. Cornell is known for its practical, reliable products designed for everyday Malaysian living.",
+    "website": "https://www.cornell.com.my",
+    "tags": ["electronics", "home appliances", "consumer electronics", "affordable"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "russel-taylor",
+    "name": "Russel Taylor",
+    "category": "electronics",
+    "description": "A Malaysian electronics and home appliance brand offering premium-looking products at competitive prices. Russel Taylor combines sleek design with practical functionality for the modern Malaysian home.",
+    "website": "https://www.russeltaylor.com.my",
+    "tags": ["electronics", "home appliances", "premium design", "modern"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "ogawa",
+    "name": "Ogawa",
     "category": "lifestyle",
-    "description": "A Malaysian grooming and lifestyle brand for men, offering high-quality beard care, skincare, and grooming products. VIM & Co. champions the modern Malaysian gentleman.",
-    "website": "https://www.vimco.my",
-    "tags": ["grooming", "men", "skincare", "lifestyle"],
-    "founded": 2016,
+    "description": "A leading Malaysian wellness brand specialising in massage chairs, health equipment, and personal care products. Ogawa has brought premium relaxation technology to homes across Asia.",
+    "website": "https://www.ogawa.com.my",
+    "tags": ["massage chair", "wellness", "health", "lifestyle"],
+    "founded": 1996,
     "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "anakku",
+    "name": "Anakku",
+    "category": "lifestyle",
+    "description": "A trusted Malaysian baby and maternity brand offering a comprehensive range of products for newborns, infants, and mothers. Anakku has been a companion for Malaysian families for over 40 years.",
+    "website": "https://www.anakku.com.my",
+    "tags": ["baby", "maternity", "family", "infant care"],
+    "founded": 1978,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "apple-crumby",
+    "name": "Apple Crumby",
+    "category": "lifestyle",
+    "description": "A Malaysian lifestyle and baby care brand offering premium, natural products for babies and young children. Apple Crumby is committed to safe, gentle formulations that parents can trust for their little ones.",
+    "website": "https://www.applecrumby.com",
+    "tags": ["baby care", "natural", "premium", "children"],
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "nutribest",
+    "name": "Nutribest",
+    "category": "health",
+    "description": "A Malaysian health supplement brand offering a comprehensive range of vitamins, minerals, and wellness products. Nutribest is committed to supporting Malaysian health and wellbeing with quality, science-backed supplements.",
+    "website": "https://www.nutribest.com.my",
+    "tags": ["supplements", "vitamins", "wellness", "health"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "caring-pharmacy",
+    "name": "Caring Pharmacy",
+    "category": "health",
+    "description": "Malaysia's largest pharmacy retail chain, providing health, beauty, and wellness products under one roof. Caring Pharmacy is trusted by millions of Malaysians for their everyday health needs.",
+    "website": "https://www.caringpharmacy.com",
+    "tags": ["pharmacy", "health", "wellness", "beauty"],
+    "founded": 1994,
+    "headquartered": "Petaling Jaya"
+  },
+  {
+    "slug": "mumin",
+    "name": "Mu'min",
+    "category": "health",
+    "description": "A Malaysian halal health supplement brand offering products rooted in Islamic wellness principles. Mu'min provides quality vitamins, supplements, and herbal products for the health-conscious Muslim consumer.",
+    "website": "https://www.muminhealth.com.my",
+    "tags": ["halal supplements", "herbal", "Islamic wellness", "health"],
+    "headquartered": "Malaysia"
+  },
+  {
+    "slug": "lonsong",
+    "name": "Lonsong",
+    "category": "fnb",
+    "description": "A Sarawakian food brand celebrating the indigenous culinary traditions of Borneo. Lonsong brings authentic Sarawakian flavours and traditional recipes to a wider audience, preserving the rich food culture of Malaysian Borneo.",
+    "website": "https://www.instagram.com/lonsong.my",
+    "tags": ["Sarawak", "Borneo", "indigenous food", "traditional"],
+    "headquartered": "Sarawak"
+  },
+  {
+    "slug": "swiss-bear",
+    "name": "Swiss Bear",
+    "category": "fnb",
+    "description": "A Malaysian chocolate and confectionery brand offering Swiss-inspired treats made locally. Swiss Bear is popular for its affordable, quality chocolate products available in supermarkets across Malaysia.",
+    "website": "https://www.swissbear.com.my",
+    "tags": ["chocolate", "confectionery", "Swiss-inspired", "affordable"],
+    "headquartered": "Malaysia"
   }
 ]

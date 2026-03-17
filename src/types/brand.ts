@@ -5,7 +5,15 @@ export type Category =
   | "beauty"
   | "chocolate"
   | "lifestyle"
-  | "health";
+  | "health"
+  | "condiments"
+  | "dairy"
+  | "biscuits"
+  | "electronics"
+  | "haircare"
+  | "bags"
+  | "perfume"
+  | "shoes";
 
 export interface Brand {
   slug: string;
@@ -27,6 +35,14 @@ export const CATEGORY_LABELS: Record<Category | "all", string> = {
   chocolate: "Chocolate",
   lifestyle: "Lifestyle",
   health: "Health",
+  condiments: "Condiments",
+  dairy: "Dairy",
+  biscuits: "Biscuits",
+  electronics: "Electronics",
+  haircare: "Haircare",
+  bags: "Bags",
+  perfume: "Perfume",
+  shoes: "Shoes",
 };
 
 export const CATEGORY_EMOJIS: Record<Category | "all", string> = {
@@ -38,4 +54,12 @@ export const CATEGORY_EMOJIS: Record<Category | "all", string> = {
   chocolate: "🍫",
   lifestyle: "🌿",
   health: "💊",
+  condiments: "🧂",
+  dairy: "🥛",
+  biscuits: "🍪",
+  electronics: "🔌",
+  haircare: "💇",
+  bags: "👜",
+  perfume: "🌸",
+  shoes: "👟",
 };
