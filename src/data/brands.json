@@ -1,0 +1,252 @@
+[
+  {
+    "slug": "secret-recipe",
+    "name": "Secret Recipe",
+    "category": "fnb",
+    "description": "Malaysia's beloved homegrown café chain, famous for its signature cakes, fusion meals, and cozy dining experience. Founded in 1997, Secret Recipe has grown to become one of the most recognised F&B brands in the country.",
+    "website": "https://www.secretrecipe.com.my",
+    "tags": ["cafe", "cakes", "restaurant", "fusion"],
+    "founded": 1997,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "fuel-shack",
+    "name": "Fuel Shack",
+    "category": "fnb",
+    "description": "A Malaysian burger joint known for its bold, hearty burgers and laid-back shack vibes. Fuel Shack serves up locally-inspired flavours with a passion for quality ingredients.",
+    "website": "https://www.fuelshack.com.my",
+    "tags": ["burger", "fast food", "casual dining"],
+    "founded": 2014,
+    "headquartered": "Selangor"
+  },
+  {
+    "slug": "ny-steak-shack",
+    "name": "NY Steak Shack",
+    "category": "fnb",
+    "description": "A Malaysian steakhouse chain that brings premium steak experiences at affordable prices. Known for its Wagyu burgers and quality cuts, NY Steak Shack is a local favourite for meat lovers.",
+    "website": "https://www.nysteakshack.com",
+    "tags": ["steak", "burgers", "wagyu", "restaurant"],
+    "founded": 2012,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "san-francisco-coffee",
+    "name": "San Francisco Coffee",
+    "category": "coffee",
+    "description": "Malaysia's homegrown specialty coffee chain, founded in 1997. SF Coffee has consistently delivered quality brews and a warm café atmosphere, becoming a staple in Malaysian coffee culture.",
+    "website": "https://www.sfcoffee.com.my",
+    "tags": ["coffee", "cafe", "specialty coffee", "beverages"],
+    "founded": 1997,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "zus-coffee",
+    "name": "ZUS Coffee",
+    "category": "coffee",
+    "description": "A rapidly growing Malaysian coffee chain built on the concept of making premium coffee accessible to everyone, every day. ZUS Coffee is known for its innovative drinks and tech-driven ordering experience.",
+    "website": "https://www.zuscoffee.com",
+    "tags": ["coffee", "cafe", "beverages", "specialty"],
+    "founded": 2019,
+    "headquartered": "Petaling Jaya"
+  },
+  {
+    "slug": "oldtown-white-coffee",
+    "name": "OldTown White Coffee",
+    "category": "coffee",
+    "description": "An iconic Malaysian brand that brought the classic Ipoh white coffee to the world. From kopitiams to international cafés, OldTown is a proud symbol of Malaysian café heritage.",
+    "website": "https://www.oldtown.com.my",
+    "tags": ["coffee", "kopitiam", "white coffee", "Malaysian heritage"],
+    "founded": 1999,
+    "headquartered": "Ipoh, Perak"
+  },
+  {
+    "slug": "marrybrown",
+    "name": "Marrybrown",
+    "category": "fnb",
+    "description": "Malaysia's largest homegrown fast-food chain and one of the world's few Muslim-owned fast food brands. Marrybrown serves fried chicken, burgers, and local favourites with a distinctly Malaysian touch.",
+    "website": "https://www.marrybrown.com",
+    "tags": ["fast food", "fried chicken", "halal", "burger"],
+    "founded": 1981,
+    "headquartered": "Johor Bahru"
+  },
+  {
+    "slug": "myburgerlab",
+    "name": "myBurgerLab",
+    "category": "fnb",
+    "description": "A cult-favourite Malaysian burger brand known for its science-lab concept, creative burger names, and premium charcoal buns. myBurgerLab has built a loyal following through quality and quirky branding.",
+    "website": "https://www.myburgerlab.com",
+    "tags": ["burger", "gourmet", "casual dining", "charcoal bun"],
+    "founded": 2012,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "tealive",
+    "name": "Tealive",
+    "category": "fnb",
+    "description": "Malaysia's leading bubble tea brand with hundreds of outlets across the country. Tealive offers a wide range of tea-based beverages crafted to suit local palates and lifestyles.",
+    "website": "https://www.tealive.com.my",
+    "tags": ["bubble tea", "beverages", "tea", "milk tea"],
+    "founded": 2017,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "bonia",
+    "name": "Bonia",
+    "category": "fashion",
+    "description": "A prestigious Malaysian fashion and lifestyle brand established in 1974. Bonia is known for its luxury leather goods, bags, shoes, and accessories — blending Asian elegance with contemporary design.",
+    "website": "https://www.bonia.com",
+    "tags": ["luxury", "bags", "leather goods", "accessories"],
+    "founded": 1974,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "padini",
+    "name": "Padini",
+    "category": "fashion",
+    "description": "One of Malaysia's most successful fashion retail groups, offering affordable and trendy clothing through brands like Padini Authentics, Vincci, and Seed. A household name in Malaysian fashion.",
+    "website": "https://www.padini.com",
+    "tags": ["clothing", "retail", "affordable fashion", "accessories"],
+    "founded": 1971,
+    "headquartered": "Petaling Jaya"
+  },
+  {
+    "slug": "larrie",
+    "name": "Larrie",
+    "category": "fashion",
+    "description": "A Malaysian footwear brand with a strong presence in local malls. Larrie offers stylish, affordable shoes and bags for everyday wear, catering to fashion-forward Malaysians.",
+    "website": "https://www.larrie.com.my",
+    "tags": ["shoes", "footwear", "bags", "accessories"],
+    "founded": 1991,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "poney",
+    "name": "Poney",
+    "category": "fashion",
+    "description": "A Malaysian children's clothing brand beloved by parents across Southeast Asia. Poney is known for its adorable, durable, and affordable kids' apparel and accessories.",
+    "website": "https://www.poney.com.my",
+    "tags": ["kids", "children", "clothing", "family"],
+    "founded": 1988,
+    "headquartered": "Petaling Jaya"
+  },
+  {
+    "slug": "ogawa",
+    "name": "Ogawa",
+    "category": "lifestyle",
+    "description": "A leading Malaysian wellness brand specialising in massage chairs, health equipment, and personal care products. Ogawa has brought premium relaxation technology to homes across Asia.",
+    "website": "https://www.ogawa.com.my",
+    "tags": ["massage chair", "wellness", "health", "lifestyle"],
+    "founded": 1996,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "caring-pharmacy",
+    "name": "Caring Pharmacy",
+    "category": "health",
+    "description": "Malaysia's largest pharmacy retail chain, providing health, beauty, and wellness products under one roof. Caring Pharmacy is trusted by millions of Malaysians for their everyday health needs.",
+    "website": "https://www.caringpharmacy.com",
+    "tags": ["pharmacy", "health", "wellness", "beauty"],
+    "founded": 1994,
+    "headquartered": "Petaling Jaya"
+  },
+  {
+    "slug": "beryls",
+    "name": "Beryl's",
+    "category": "chocolate",
+    "description": "Malaysia's premium chocolate brand, crafting fine chocolates since 1995. Beryl's is the go-to gift chocolate in Malaysia, loved for its rich flavours and elegant packaging.",
+    "website": "https://www.beryls.com",
+    "tags": ["chocolate", "confectionery", "gift", "premium"],
+    "founded": 1995,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "daim",
+    "name": "Daim",
+    "category": "chocolate",
+    "description": "A homegrown Malaysian chocolate brand known for its distinctive crunchy toffee-almond filling coated in milk chocolate. Daim has become an iconic Malaysian treat cherished across generations.",
+    "website": "https://www.daim.com.my",
+    "tags": ["chocolate", "toffee", "confectionery", "candy"],
+    "founded": 1980,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "koko-loko",
+    "name": "Koko Loko",
+    "category": "chocolate",
+    "description": "A Malaysian artisan chocolate brand committed to sustainable, farm-to-bar chocolate making using locally-sourced Malaysian cacao. Koko Loko champions the unique flavours of Malaysian terroir.",
+    "website": "https://www.kokoloko.my",
+    "tags": ["artisan", "chocolate", "sustainable", "local cacao"],
+    "founded": 2015,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "simplysiti",
+    "name": "SimplySiti",
+    "category": "beauty",
+    "description": "A Malaysian beauty brand founded by singing legend Siti Nurhaliza. SimplySiti offers skincare and cosmetics products formulated for Southeast Asian skin, blending natural ingredients with modern science.",
+    "website": "https://www.simplysiti.com",
+    "tags": ["skincare", "cosmetics", "halal beauty", "Malaysian celebrity"],
+    "founded": 2008,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "nurraysa",
+    "name": "Nurraysa",
+    "category": "beauty",
+    "description": "A halal-certified Malaysian beauty brand offering skincare, cosmetics, and personal care products. Nurraysa is committed to clean beauty formulations that cater to modern Muslim women.",
+    "website": "https://www.nurraysa.com",
+    "tags": ["halal", "skincare", "cosmetics", "clean beauty"],
+    "founded": 2013,
+    "headquartered": "Shah Alam"
+  },
+  {
+    "slug": "naelofar",
+    "name": "Naelofar",
+    "category": "fashion",
+    "description": "A Malaysian modest fashion brand founded by celebrity Neelofa. Known for its premium hijabs, modest wear, and accessories, Naelofar has redefined contemporary modest fashion in Malaysia.",
+    "website": "https://www.naelofar.com",
+    "tags": ["modest fashion", "hijab", "accessories", "halal"],
+    "founded": 2014,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "noor-arfa",
+    "name": "Noor Arfa",
+    "category": "fashion",
+    "description": "A renowned Malaysian batik and craft brand from Terengganu, preserving the art of traditional batik-making while blending it with contemporary fashion design. A true Malaysian cultural heritage brand.",
+    "website": "https://www.noorarfa.com",
+    "tags": ["batik", "traditional craft", "heritage", "fashion"],
+    "founded": 1986,
+    "headquartered": "Terengganu"
+  },
+  {
+    "slug": "loob-holding",
+    "name": "Loob Holding (Tealive Parent)",
+    "category": "fnb",
+    "description": "The Malaysian F&B powerhouse behind Tealive and other beverage brands. Loob Holding drives Malaysian F&B innovation and expansion across Southeast Asia.",
+    "website": "https://www.loob.com.my",
+    "tags": ["beverages", "F&B", "bubble tea", "conglomerate"],
+    "founded": 2010,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "familia",
+    "name": "Familia",
+    "category": "fnb",
+    "description": "A Malaysian dining brand focused on hearty, comforting meals for the whole family. Familia brings quality home-style cooking into a modern restaurant setting across Malaysia.",
+    "website": "https://www.familia.com.my",
+    "tags": ["restaurant", "family dining", "comfort food"],
+    "founded": 2010,
+    "headquartered": "Kuala Lumpur"
+  },
+  {
+    "slug": "vim-co",
+    "name": "VIM & Co.",
+    "category": "lifestyle",
+    "description": "A Malaysian grooming and lifestyle brand for men, offering high-quality beard care, skincare, and grooming products. VIM & Co. champions the modern Malaysian gentleman.",
+    "website": "https://www.vimco.my",
+    "tags": ["grooming", "men", "skincare", "lifestyle"],
+    "founded": 2016,
+    "headquartered": "Kuala Lumpur"
+  }
+]
